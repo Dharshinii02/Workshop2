@@ -56,9 +56,9 @@ To implement real-time object detection using the YOLOv4 deep learning model and
 
 ## Program
 
-### Developed By: Lorena Avelyn R
+### Developed By: Dharshini J
 
-### Register Number: 212224040174
+### Register Number: 212224240036
 
 ```python
 import cv2
